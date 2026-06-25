@@ -27,6 +27,13 @@ const meta = {
       options: [undefined, 'inverse'],
     },
   },
+  decorators: [
+    (Story) => (
+      <div style={{ maxInlineSize: '37.5rem' }}>
+        <Story />
+      </div>
+    ),
+  ],
   render: ({ children, ...args }) => (
     <Figure>
       <Image

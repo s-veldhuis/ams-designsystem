@@ -35,6 +35,13 @@ const meta = {
       },
     ],
   },
+  decorators: [
+    (Story) => (
+      <div style={{ maxInlineSize: '37.5rem' }}>
+        <Story />
+      </div>
+    ),
+  ],
 } satisfies Meta<typeof ImageSlider>
 
 export default meta

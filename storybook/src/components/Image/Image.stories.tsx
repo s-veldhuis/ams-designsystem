@@ -10,6 +10,13 @@ import { Image } from '@amsterdam/design-system-react/src'
 const meta = {
   title: 'Components/Media/Image',
   component: Image,
+  decorators: [
+    (Story) => (
+      <div style={{ maxInlineSize: '37.5rem' }}>
+        <Story />
+      </div>
+    ),
+  ],
 } satisfies Meta<typeof Image>
 
 export default meta
